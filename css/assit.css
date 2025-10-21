@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(90deg, #450693, #8C00FF);
+}
+
+.chat-container {
+    width: 400px;
+    background: #101ee387;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    max-height: 600px;
+}
+
+.chat-window {
+    flex-grow: 1;
+    padding: 55px;
+    overflow-y: auto;
+    border-bottom: 1px solid #ddd;
+}
+
+.message {
+    margin-bottom: 15px;
+}
+
+.message.user {
+    text-align: right;
+}
+
+.message.user .msg-text {
+    background: linear-gradient(135deg, #450693, #8C00FF);
+    color: white;
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 15px 15px 0 15px;
+}
+
+.message.ai .msg-text {
+    background: #eee;
+    color: #333;
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 15px 15px 15px 0;
+}
+
+.chat-form {
+    display: flex;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+#user-input {
+    flex-grow: 1;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    background: linear-gradient(135deg, #450693, #8C00FF);
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #450693;
+}
